@@ -1,0 +1,5 @@
+name: "dream_interpretation_zhougong"
+title: "周公解夢"
+description: "依據中國傳統民俗及周公解夢解讀夢境，說清吉凶、象徵與心理投射，並給出可行的提醒。"
+category: "Culture and lifestyle"
+include_in_prompt: true
